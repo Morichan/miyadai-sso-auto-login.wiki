@@ -8,3 +8,11 @@
 ```sh
 while true; do ./croning.sh > /dev/null; date; sleep 10; done
 ```
+
+# 長時間起動を判定して強制終了する
+
+croning.sh
+
+```sh
+timeout -sKILL 60 コマンド
+```
